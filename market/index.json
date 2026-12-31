@@ -15,6 +15,12 @@
           "en": "Memory",
           "zh": "记忆"
         }
+      },
+      "cleanup": {
+        "title": {
+          "en": "Cleanup",
+          "zh": "清理"
+        }
       }
     },
     "labels": {
@@ -93,6 +99,57 @@
             "type": "git",
             "url": "https://github.com/RaneVale/dsh-smart-memory-plus",
             "commit": "438dac4de61c385156690e4bc7dc36ad55466c65"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-safe-cleanup",
+      "title": {
+        "en": "dsh Safe Cleanup",
+        "zh": "安全清理"
+      },
+      "description": {
+        "en": "Safe cleanup for DeepSeek Harness: classified scan of caches and orphan files, risk tiers, two-phase confirmation and a restorable quarantine — while structurally protecting DSH-modified system/config files and all installed plugin data. Zero runtime dependencies, Docker and desktop.",
+        "zh": "面向 DeepSeek Harness 的安全清理插件：分类扫描缓存与孤儿文件、风险分档、两段式确认与可恢复隔离区；结构性保护 DSH 修改过的系统/配置文件及所有已装插件数据。零运行时依赖，Docker 与桌面版通用。"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4IiB3aWR0aD0iMTI4IiBoZWlnaHQ9IjEyOCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJkc2gtc2FmZS1jbGVhbnVwIj4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iZyIgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjEiPgogICAgICA8c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiMyZjllNzkiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjNjNjYmE3Ii8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8cGF0aCBkPSJNNjQgOCAxMDggMjR2MzRjMCAzMC0xOSA1MC00NCA2Mi0yNS0xMi00NC0zMi00NC02MlYyNHoiIGZpbGw9InVybCgjZykiLz4KICA8ZyBmaWxsPSJub25lIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iNyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj4KICAgIDxwYXRoIGQ9Ik00MiA1OGg0NE00OCA3MGgzMiIvPgogICAgPHBhdGggZD0iTTY0IDM4djM0Ii8+CiAgPC9nPgogIDxwYXRoIGQ9Im01MCA4OCAxMiAxMiAyMi0yNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjkiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgo8L3N2Zz4=",
+      "author": "RaneVale",
+      "homepage": "https://github.com/RaneVale/dsh-safe-cleanup#readme",
+      "repository": {
+        "url": "https://github.com/RaneVale/dsh-safe-cleanup"
+      },
+      "metadata": {
+        "category": "cleanup",
+        "keywords": [
+          "dsh",
+          "dsh-plugin",
+          "dsh-bundle",
+          "deepseek-harness",
+          "cleanup",
+          "cache",
+          "orphan-files",
+          "safe-cleanup",
+          "disk-cleanup"
+        ],
+        "labels": [
+          "featured"
+        ],
+        "sortKeys": {
+          "stars": 0
+        }
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1798712912,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/RaneVale/dsh-safe-cleanup",
+            "commit": "025e92dea24e2b5995ca80a2f351057d2f1aa73d"
           },
           "engines": {
             "dsh": ">=0.3.0-rc.1"

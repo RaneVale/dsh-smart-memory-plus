@@ -1,5 +1,7 @@
 # dsh Smart Memory Plus
 
+**简体中文** · [English](./README.en.md)
+
 **dsh Smart Memory Plus** 是面向 DeepSeek Harness（DSH）的成长型长期记忆与自我进化 host 插件：五轨记忆、技能进化、四轨待办、COI 调度、会话广播 / 搜索 / 评审、提示词、便签、同步、无限画板、书签与全套设置页，15 项功能全部默认开启、可逐个关闭。
 
 ```bash
@@ -207,3 +209,11 @@ npm run check && npm test
 ## 归属与许可证
 
 基于 [EscapeKarma/dsh-memory-evolve](https://github.com/EscapeKarma/dsh-memory-evolve) 复刻并品牌化，上游为 [csyangwen/dsh-memory-evolve](https://github.com/csyangwen/dsh-memory-evolve)。保留 MIT 许可证与 [NOTICE](./NOTICE) 归属声明；本仓库遵循 [LICENSE](./LICENSE)（MIT）。
+
+## 文档规范（硬性条件）
+
+1. 插件说明必须同时维护中英文两版：`README.md`（中文）与 `README.en.md`（纯英文）。
+2. 中文是主要语言，`README.md` 为仓库默认首先展示的版本。
+3. 两版顶部必须提供互相切换的链接；进入 `README.en.md` 后只看到英文内容，不混入中文正文。
+4. 两版章节结构、安装 / CLI 命令与校验脚本保持一致，不得只更新其中一版。
+5. 以上由 `npm test` 中的 `test/bilingual-docs.test.js` 强制校验，违反任意一条即测试失败。

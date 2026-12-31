@@ -51,6 +51,7 @@ dsh plugin --profile <your-profile> add ./dsh-smart-memory-plus
 3. 在 Discover 搜索 `dsh Smart Memory Plus`（或 `smart memory`、`memory`），打开卡片 → **Install** → 确认版本与来源（Git 仓库 + 固定 commit）→ 自动完成 `dsh plugin add`。
 
 索引文件由 `@deepseek-ai/dsh-plugin-market-index` 官方校验器验证通过（`npm run validate:market`），格式为 format 1，版本来源为固定 commit 的 `git` 源（`git+https://github.com/RaneVale/dsh-smart-memory-plus.git#<commit>`）。
+> 本索引同时收录 [`dsh-safe-cleanup`（安全清理）](https://github.com/RaneVale/dsh-safe-cleanup)；已配置该索引源的 Discover 无需任何改动，刷新即可搜到并安装。
 
 **B. 社区插件市场插件（自动收录 `dsh-plugin` topic）**
 

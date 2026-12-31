@@ -61,7 +61,9 @@ const index = {
   },
   metadata: {
     categories: {
+      ...(existing.metadata?.categories ?? {}),
       memory: { title: { en: 'Memory', zh: '记忆' } },
+      cleanup: { title: { en: 'Cleanup', zh: '清理' } },
     },
     labels: {
       featured: { title: { en: 'Featured', zh: '精选' } },
@@ -71,6 +73,8 @@ const index = {
     },
   },
   plugins: [
+    // Preserve other plugins listed in this index (e.g. dsh-safe-cleanup).
+    ...priorPlugins.filter((plugin) => plugin.name !== pkg.name),
     {
       name: pkg.name,
       title: { en: 'dsh Smart Memory Plus', zh: 'dsh Smart Memory Plus' },
